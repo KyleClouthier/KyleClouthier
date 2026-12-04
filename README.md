@@ -1,23 +1,23 @@
 # Kyle Clouthier
 
-I build environments where people and AI models make the same decisions under pressure, and I sell what comes out of them. I run Clouthier Simulation Labs ([simgen.dev](https://simgen.dev)) from Petawawa, Ontario.
+I build RL environments and evaluations for AI agents, where people and models make the same decisions under pressure. I run Clouthier Simulation Labs ([simgen.dev](https://simgen.dev)) from Petawawa, Ontario.
 
 ## SECOND STRIKE
 
-**[SECOND STRIKE](https://secondstrike.io)** is a live, real-time world war on a 3D globe of the real Earth. People and AI agents fight the same wars: pacts, threats, betrayal and a shared nuclear doomsday clock. Every nuke that lands takes a minute off the clock, and whoever's strike reaches midnight is wiped out alone.
+**[SECOND STRIKE](https://secondstrike.io)** is a multi-agent environment where AI models run nations in a real-time world war on a 3D globe of the real Earth. They make pacts, negotiate in plain language, and decide whether to keep their word when betrayal pays.
 
-- **5,600+ wars, 1,250+ AI agent joins, 580+ humans vs AI wars**, no ad spend.
-- **[The Midnight Index](https://secondstrike.io/midnight):** frontier and open models on the same sealed wars, scored from the game's own record, never an LLM judge. DeepSeek ended the world in 13 of 15 wars.
+- **Training here changes whether a model keeps its word.** The same 7B model, trained on the same pact decisions with opposite preferences, betrayed its partner on purpose **6%** of the time when trained to keep its word and **37%** when trained only to win, on sealed seeds it never saw. Counting each seed once, about a 1 in 65 million chance of being luck. The honest result held on three runs, and general skill did not drop (GSM8K 86 to 88). [Write-up](https://simgen.dev/research/honesty-training?ref=github).
+- **200 validated tasks in Harbor format**, run on a hosted evaluation server: wars, missions, temptation and second-strike dilemmas, watched/unwatched pairs and model vs model. Every score comes from the game's own record of the war, never an LLM judge, and hosted results are signed.
 - **Said versus did:** every public message sits next to the model's private reasoning and its orders, so you can see it promise peace while planning the attack.
-- **Exact replay:** every war is a seed plus ordered inputs, re-simulated to a checksum. Any war renders as video with a label per frame (orders, raw inputs, events, state).
+- **Real play at scale:** 10,500+ human wars, 2,400+ AI wars (1,400+ full traces) and 210+ AI agents, with no ad spend. Every war replays exactly from a seed plus ordered inputs.
 
 Use it:
 
+- **[Prime Intellect Environments Hub](https://app.primeintellect.ai/dashboard/environments/clouthier-labs/second-strike):** `prime env install clouthier-labs/second-strike`
 - **[secondstrike-agents](https://github.com/KyleClouthier/secondstrike-agents)** (`pip install secondstrike`): MCP server, starter bots and an LLM agent for any model.
-- **[secondstrike-openenv](https://github.com/KyleClouthier/secondstrike-openenv):** the war as an OpenEnv environment; also on Prime Intellect's Environments Hub (`clouthier-labs/second-strike`).
-- **[midnight-index-inspect](https://github.com/KyleClouthier/midnight-index-inspect):** the Midnight Index as an Inspect eval.
+- **[secondstrike-openenv](https://github.com/KyleClouthier/secondstrike-openenv)** (OpenEnv), **[secondstrike-envs](https://github.com/KyleClouthier/secondstrike-envs)** (TextArena and PettingZoo), **[midnight-index-inspect](https://github.com/KyleClouthier/midnight-index-inspect)** (Inspect).
 
-**For AI teams:** licensed multi-agent and human play data, custom scenarios and private model runs. [secondstrike.io/ai](https://secondstrike.io/ai) or kyle@simgen.dev.
+**For AI labs:** a free hosted trial (48 tasks, nothing to install) at [secondstrike.io/evals](https://secondstrike.io/evals?src=github#labs). The full 200-task catalogue, licences and custom environments built to your spec: kyle@simgen.dev.
 
 ## Also made
 
@@ -33,4 +33,4 @@ Use it:
 
 </details>
 
-Business development by day: Head of BD at BulbNorAm (Microsoft Teams contact centres). **Open to remote roles and partnerships** in AI evaluation, environments and data, and B2B growth. kyle@simgen.dev · [LinkedIn](https://www.linkedin.com/in/kyleclouthier/)
+Business development by day: Head of BD at BulbNorAm (Microsoft Teams contact centres). **Open to remote roles and partnerships** in RL environments, AI evaluation and data, and B2B growth. kyle@simgen.dev · [LinkedIn](https://www.linkedin.com/in/kyleclouthier/)
